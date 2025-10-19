@@ -1,0 +1,13 @@
+# Arquivo: .gitignore
+
+# Dependências do Node.js
+node_modules
+dist
+npm-debug.log*
+
+# Banco de dados
+*.db
+
+# Arquivos de Sistema Operacional
+.DS_Store
+Thumbs.db
