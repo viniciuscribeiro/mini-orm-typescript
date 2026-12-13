@@ -18,26 +18,32 @@ User.select('id', 'email').where('name', '=', 'Alice').get();
 
 -----
 
-## 📑 Índice
+<a id="indice"></a>
 
-  - [Sobre o Projeto](https://www.google.com/search?q=%23-sobre-o-projeto)
-  - [Arquitetura em Camadas](https://www.google.com/search?q=%23-arquitetura-em-camadas)
-  - [Como Usar (Exemplos de API)](https://www.google.com/search?q=%23-como-usar-exemplos-de-api)
-  - [Tecnologias Utilizadas](https://www.google.com/search?q=%23-tecnologias-utilizadas)
-  - [Como Executar o Projeto](https://www.google.com/search?q=%23-como-executar-o-projeto)
-  - [Contato](https://www.google.com/search?q=%23-Contato)
+## Índice
+
+  - [Sobre o Projeto](#sobre-o-projeto)
+  - [Arquitetura em Camadas](#arquitetura-em-camadas)
+  - [Como Usar (Exemplos de API)](#como-usar-exemplos-de-api)
+  - [Tecnologias Utilizadas](#tecnologias-utilizadas)
+  - [Como Executar o Projeto](#como-executar-o-projeto)
+  - [Contato](#contato)
 
 -----
 
-## 📖 Sobre o Projeto
+<a id="sobre-o-projeto"></a>
+
+## Sobre o Projeto
 
 O MiniORM é um projeto acadêmico com o objetivo de desmistificar o funcionamento interno de um Mapeador Objeto-Relacional. Em vez de ser uma aplicação para um usuário final, é uma **ferramenta para desenvolvedores**, construída do zero com TypeScript, focando em princípios de arquitetura de software, abstração e design patterns.
 
-O resultado é uma pequena biblioteca que permite a manipulação de um banco de dados SQLite de forma programática e segura.
+O resultado é uma pequena biblioteca que permite a manipulação de um banco de dados SQLite por meio de consultas encadeadas. Os valores dos filtros são passados como parâmetros ao SQLite.
 
 -----
 
-## 🏗️ Arquitetura em Camadas
+<a id="arquitetura-em-camadas"></a>
+
+## Arquitetura em Camadas
 
 O sistema foi construído em três camadas de abstração, onde cada camada se apoia na anterior:
 
@@ -64,7 +70,9 @@ A camada final de abstração, que mapeia tabelas do banco para classes no códi
 
 -----
 
-## ✨ Como Usar (Exemplos de API)
+<a id="como-usar-exemplos-de-api"></a>
+
+## Como Usar (Exemplos de API)
 
 A utilização do MiniORM foi projetada para ser simples e intuitiva.
 
@@ -104,7 +112,9 @@ const alice = await User.select<User>('email', 'name')
 
 -----
 
-## 🚀 Tecnologias Utilizadas
+<a id="tecnologias-utilizadas"></a>
+
+## Tecnologias Utilizadas
 
   - **Node.js**
   - **TypeScript**
@@ -113,7 +123,9 @@ const alice = await User.select<User>('email', 'name')
 
 -----
 
-## ⚙️ Como Executar o Projeto
+<a id="como-executar-o-projeto"></a>
+
+## Como Executar o Projeto
 
 **Pré-requisitos:**
 
@@ -122,12 +134,12 @@ const alice = await User.select<User>('email', 'name')
 **1. Clone o repositório e instale as dependências:**
 
 ```bash
-git clone https://github.com/viniciuscribeiro/mini-orm.git # Substitua pela URL correta
-cd mini-orm
+git clone https://github.com/viniciuscribeiro/mini-orm-typescript.git
+cd mini-orm-typescript
 npm install
 ```
 
-**2. Execute o script de teste:**
+**2. Execute a demonstração local:**
 O arquivo `src/index.ts` contém um exemplo de uso que cria a tabela, insere dados e faz consultas.
 
 ```bash
@@ -138,7 +150,9 @@ O terminal exibirá o resultado das queries construídas e executadas pelo ORM.
 
 -----
 
-## 📞 Contato
+<a id="contato"></a>
+
+## Contato
 
 **Vinicius Cordeiro Ribeiro**
 
